@@ -7,13 +7,12 @@ Sou estudante de Análise e Desenvolvimento de Sistemas (ADS) na Unifor, atualme
 - Desenvolvimento Full Stack
 - Ciência de Dados e Inteligência Artificial
 - Automação e Sistemas Web
-- Produção de Conteúdo para Redes Sociais
 
 ## 🛠️ Tecnologias que Estou Explorando
-- **Frontend**: HTML, CSS, JavaScript, React, Next.js
-- **Backend**: Python (Flask), Java, Node
-- **Banco de Dados**: MySQL
-- **Ferramentas**: Git, WampServer, Bootstrap
+- **Frontend**: HTML, CSS, JavaScript, React, Next.js, Typescript
+- **Backend**: Python (Flask), Java, Node, Nestjs
+- **Banco de Dados**: MySQL, Postgre
+- **Ferramentas**: Git, Bootstrap, tailwind
 
 ## 📚 O que Estou Estudando
 - Criação de projetos com Spring Boot

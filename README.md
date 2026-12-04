@@ -13,17 +13,21 @@
 
 ## 👨‍💻 Sobre mim
 
-Sou estudante de **Análise e Desenvolvimento de Sistemas na Unifor** e desenvolvedor full stack. Gosto de construir sistemas que vão para produção e continuam de pé com uso real: com filas, testes de carga, segurança e gente usando todo dia.
+Sou **formado em Análise e Desenvolvimento de Sistemas pela Unifor** e faço **pós-graduação em Engenharia de Software na Estácio**.
 
-Hoje desenvolvo, de ponta a ponta, a **Central do Assinante da Softway**, a plataforma que um provedor de internet fibra usa para atender os clientes: **app mobile, painel de atendimento e backend**, do banco de dados à tela do celular.
+Trabalho na **Softway Fibra**, provedor de internet em **Maranguape (CE)**, desenvolvendo os sistemas da empresa. Um deles é a **Central do Assinante**, um **aplicativo para Android e iOS** que desenvolvo de ponta a ponta junto com o painel de atendimento e o backend, do banco de dados à tela do celular.
 
+Gosto de construir sistemas que vão para produção e continuam de pé com uso real: com filas, testes de carga, segurança e gente usando todo dia.
+
+- 💼 **Trabalho na:** Softway Fibra, em Maranguape (CE)
+- 🎓 **Formação:** graduação em ADS (Unifor) e pós em Engenharia de Software (Estácio, em andamento)
 - 🔭 **Trabalhando em:** atendimento automático com IA e integração com o WhatsApp
 - 🌱 **Estudando:** Spring Boot, Ciência de Dados e Inteligência Artificial
 - 🎯 **Interesses:** desenvolvimento full stack, sistemas distribuídos, automação e IA aplicada
 
 ## 🚀 Projeto em destaque: Central do Assinante Softway
 
-> Plataforma de autoatendimento e atendimento ao cliente de um provedor de internet fibra, **em produção**.
+> Aplicativo para **Android e iOS** e plataforma de atendimento que os clientes da Softway Fibra usam no dia a dia, **em produção**.
 > O código é privado (produto da empresa); aqui está o que ela faz e como foi construída.
 
 <div align="center">
@@ -36,7 +40,7 @@ Hoje desenvolvo, de ponta a ponta, a **Central do Assinante da Softway**, a plat
 
 | 📱 App do assinante | 🖥️ Painel de atendimento | ⚙️ Backend |
 |:--|:--|:--|
-| **Expo · React Native** | **Next.js · React** | **Node.js · Express 5 · TypeScript** |
+| **Android e iOS · Expo · React Native** | **Next.js · React** | **Node.js · Express 5 · TypeScript** |
 | Faturas com Pix e código de barras, consumo de internet, chat ao vivo com áudio, foto e vídeo, campanhas e notificações push | Atendimento em tempo real por setor, tags, monitoramento das conversas, chat interno, mensagens prontas, envio em massa e avaliação dos atendentes | API REST e WebSocket, workers com filas, IA, integração com o ERP do provedor e com o WhatsApp |
 
 ### ✨ Destaques técnicos
@@ -58,7 +62,7 @@ Hoje desenvolvo, de ponta a ponta, a **Central do Assinante da Softway**, a plat
 
 ```mermaid
 flowchart LR
-    APP["📱 App do assinante<br/>Expo · React Native"]
+    APP["📱 App Android e iOS<br/>Expo · React Native"]
     PAINEL["🖥️ Painel de atendimento<br/>Next.js"]
     WA["💬 WhatsApp<br/>Cloud API da Meta"]
     API["⚙️ API<br/>Express 5 · TypeScript"]
@@ -88,9 +92,9 @@ flowchart LR
 
 </details>
 
-## 🧩 Outros projetos
+## 🧩 Outros sistemas na Softway Fibra
 
-| Projeto | Stack |
+| Sistema | Stack |
 |:--|:--|
 | 🚗 **Rastreador veicular**: frota e motoristas no mapa | NestJS · GraphQL · BullMQ · Next.js · Leaflet |
 | 🤝 **Sistema de indicações** | Go (Gin) · Next.js |
@@ -98,8 +102,8 @@ flowchart LR
 | 🌐 **Landing page** com globo 3D | Next.js · Three.js |
 | 📅 **Agenda** | Next.js · React Query · Ant Design |
 | 📶 **Teste de velocidade** próprio | LibreSpeed · Nginx · Docker |
-| 📦 **Gerenciamento de produtos** | Projeto acadêmico |
-| 🐾 **Sistema para hotéis de pets** | Projeto acadêmico |
+
+**Projetos acadêmicos:** sistema de gerenciamento de produtos 📦 e sistema para hotéis de pets 🐾.
 
 ## 🛠️ Tecnologias
 

@@ -5,8 +5,8 @@
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1200&color=0EA5E9&center=true&vCenter=true&width=640&lines=Backend+%C2%B7+Mobile+%C2%B7+Web;App%2C+painel+e+API+em+produ%C3%A7%C3%A3o;Filas%2C+tempo+real+e+IA+no+atendimento" alt="Backend, mobile e web" />
 
 <p>
-  <a href="https://linkedin.com/in/ronaldo"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-  <a href="mailto:ronaldo00flho@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+  <a href="https://www.linkedin.com/in/ronaldo-moreira-240970292/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="mailto:ronaldo00filho@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
 </p>
 
 </div>
@@ -147,7 +147,7 @@ flowchart LR
 
 Estou sempre aberto a novos desafios e oportunidades. Bora conversar!
 
-- **Email:** ronaldo00flho@gmail.com
-- **LinkedIn:** [linkedin.com/in/ronaldo](https://linkedin.com/in/ronaldo)
+- **Email:** ronaldo00filho@gmail.com
+- **LinkedIn:** [linkedin.com/in/ronaldo-moreira-240970292](https://www.linkedin.com/in/ronaldo-moreira-240970292/)
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0EA5E9,100:0F172A&height=110&section=footer" width="100%" alt="" />
